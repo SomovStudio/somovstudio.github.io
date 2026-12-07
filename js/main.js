@@ -10,9 +10,9 @@ document.addEventListener('DOMContentLoaded', function() {
         }
     }
 
-    changeDownloadUrl(btnHatDownload1, 'https://somovstudio.github.io/ru/download/Hat-1.5.7.zip');
-    changeDownloadUrl(btnHatDownload2, 'https://somovstudio.github.io/ru/download/Hat-1.5.7.zip');
-    changeDownloadUrl(btnPluginDownload, 'https://github.com/SomovStudio/HatPluginMySql/releases/download/1.0.15.0/HatPluginMySql-1.0.15.0.zip');
+    changeDownloadUrl(btnHatDownload1, 'https://somovstudio.github.io/ru/download/Hat-1.5.8.zip');
+    changeDownloadUrl(btnHatDownload2, 'https://somovstudio.github.io/ru/download/Hat-1.5.8.zip');
+    changeDownloadUrl(btnPluginDownload, 'https://somovstudio.github.io/ru/download/HatPluginMySql-1.0.15.0.zip');
 
     function updateHatVersion(version, date) {
         const versionElement = document.getElementById('HatVersion');
@@ -21,7 +21,7 @@ document.addEventListener('DOMContentLoaded', function() {
         if (dateElement) dateElement.textContent = date;
     }
 
-    updateHatVersion('v1.5.7', 'Nov. 7, 2026'); // update 07.11.2026
+    updateHatVersion('v1.5.8', 'Dec. 7, 2026'); // update 07.12.2026
 
     function buttonMenu()
     {
